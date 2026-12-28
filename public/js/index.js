@@ -208,33 +208,5 @@ while (corect) {
                 }
             }
         }
-    }
-    
-
-//         let email    = prompt("entre your Email: ")
-//         let age      = prompt("entre your Age: ")
-//         let password = prompt("entre your Password: ")
-//         let pass_com = prompt("Confirme your Password: ")
-//     break
+    }    
 }
-
-// const names = [];
-
-// function isValidName(fullName) {
-//   // spaces, majuscules o minuscules, bla numbers o symbols
-//   const format = /^[A-Z][a-z]*( [A-Z][a-z]*)*$/;
-
-//   // 3adad l7orouf bla spaces
-//   const letters = fullName.replace(/ /g, "").length;
-
-//   return format.test(fullName) && letters >= 5;
-// }
-
-// const fullName = prompt("Dakhel fullname:");
-
-// if (fullName !== null && isValidName(fullName)) {
-//   names.push(fullName);
-//   alert("T-sajjel: " + fullName);
-// } else {
-//   alert("Fullname ghalet");
-// }
