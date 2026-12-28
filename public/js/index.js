@@ -81,3 +81,79 @@
 //             # History:
 //             - Ability to view the entire transaction history.
 
+
+let stock = []
+let corect = true
+function isValidName(fullname) {
+  const format = /^[A-Z][a-z]*( [A-Z][a-z]*)*$/;
+  const letters = fullname.replace(/ /g, "").length;
+  return format.test(fullname) && letters >= 5;
+}
+function isValidEmail(email) {
+  const format = /^[^@\s]+@[^@\s]+$/;
+  return format.test(email) && email.length >= 10 && !exists;
+}
+function isValidAge(age) {
+  const n = Number(age);
+  return Number.isInteger(n) && n > 0 && n < 100;
+}
+while (corect) {
+    let chois = prompt("entre you chois \n 1- sign up \n 2- log in \n 2- change password");
+            
+    if (chois == 1) {
+        while(corect){
+            let fullname = prompt("entre your Full Name: \n ")
+            if (fullname !== null && isValidName(fullname)) {
+            alert("your name: " + fullname)
+            } else {
+            alert("Fullname ghalet")
+            fullname = prompt("entre your Full Name: \n- The first letter should be capitalized.\n - Check that all other characters are in lowercase.\n - The name must consist entirely of letters.")
+            
+            }
+            // ===============================================
+            let email = prompt("entre your Email: ")
+            if (email !== null && isValidEmail(email)) {
+            alert("your Email: " + email)
+            } else {
+            alert("Email ghalet");
+            email = prompt("entre your Email: \n- no spaces in the middle.\n - contain exactly one (@) symbol.\n - the email is unique.")
+            }
+            // ===============================================
+            let age = prompt("entre your Age: ")
+            if (age !== null && isValidAge(age)) {
+            alert("your Age: " + age)
+            } else {
+            alert("Age ghalet")
+            age = prompt("entre your age: \n- the age is between 1 to 99.")
+            }
+        } 
+    }
+    
+
+//         let email    = prompt("entre your Email: ")
+//         let age      = prompt("entre your Age: ")
+//         let password = prompt("entre your Password: ")
+//         let pass_com = prompt("Confirme your Password: ")
+//     break
+}
+
+// const names = [];
+
+// function isValidName(fullName) {
+//   // spaces, majuscules o minuscules, bla numbers o symbols
+//   const format = /^[A-Z][a-z]*( [A-Z][a-z]*)*$/;
+
+//   // 3adad l7orouf bla spaces
+//   const letters = fullName.replace(/ /g, "").length;
+
+//   return format.test(fullName) && letters >= 5;
+// }
+
+// const fullName = prompt("Dakhel fullname:");
+
+// if (fullName !== null && isValidName(fullName)) {
+//   names.push(fullName);
+//   alert("T-sajjel: " + fullName);
+// } else {
+//   alert("Fullname ghalet");
+// }
