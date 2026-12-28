@@ -91,42 +91,86 @@ function isValidName(fullname) {
 }
 function isValidEmail(email) {
   const format = /^[^@\s]+@[^@\s]+$/;
+  const exists = stock.some(user => user.email === email);
   return format.test(email) && email.length >= 10 && !exists;
 }
 function isValidAge(age) {
   const n = Number(age);
   return Number.isInteger(n) && n > 0 && n < 100;
 }
+function isValidPassword(password) {
+    const noSpaces = !password.includes(" ");
+    const hasSpecial = /[@#\-+*\/]/.test(password);
+    return noSpaces && hasSpecial && password.length >= 7;
+}
 while (corect) {
     let chois = prompt("entre you chois \n 1- sign up \n 2- log in \n 2- change password");
             
     if (chois == 1) {
-        while(corect){
-            let fullname = prompt("entre your Full Name: \n ")
+        
+        while(true){
+            let fullname, age, email, password
+            while (true) {
+            fullname = prompt("entre your Full Name: \n ")
             if (fullname !== null && isValidName(fullname)) {
             alert("your name: " + fullname)
+            break
             } else {
-            alert("Fullname ghalet")
-            fullname = prompt("entre your Full Name: \n- The first letter should be capitalized.\n - Check that all other characters are in lowercase.\n - The name must consist entirely of letters.")
-            
+            alert("Fullname is note cerrect")
+            }
             }
             // ===============================================
-            let email = prompt("entre your Email: ")
-            if (email !== null && isValidEmail(email)) {
-            alert("your Email: " + email)
-            } else {
-            alert("Email ghalet");
-            email = prompt("entre your Email: \n- no spaces in the middle.\n - contain exactly one (@) symbol.\n - the email is unique.")
-            }
-            // ===============================================
-            let age = prompt("entre your Age: ")
+            while (true) {
+                age = prompt("entre your Age: \n- between 1 and 99.")
             if (age !== null && isValidAge(age)) {
             alert("your Age: " + age)
+            break
             } else {
-            alert("Age ghalet")
-            age = prompt("entre your age: \n- the age is between 1 to 99.")
+            alert("Age is note cerrect")
             }
+            }
+            // ===============================================
+            while (true) {
+            email = prompt("entre your Email: \n- no spaces in the middle.\n- exactly one (@) symbol.\n- the email is unique.")
+            if (email !== null && isValidEmail(email)) {
+            alert("your Email: " + email)
+            break
+            } else {
+            alert("Email is note cerrect")
+            }
+            }
+            // ===============================================
+            while (true) {
+                password = prompt("entre your Password: ")
+            if (password !== null && isValidPassword(password)) {
+            alert("your Password: " + password)
+            break
+            } else {
+            alert("Password is note cis note cerrect");
+            }
+            }
+            // ===============================================
+            while (true) {
+                let passwordCon = prompt("entre your Password: ")
+            if (passwordCon == password && isValidPassword(password)) {
+            alert("your Password: " + passwordCon)
+            break
+            } else {
+            alert("Password confirmed is note cerrect");
+            }
+            }
+            stock.push({
+            fullname: fullname,
+            age: Number(age),
+            email: email,
+            password: password
+            })
+            console.table(stock)
+            break
         } 
+        
+    } else if (chois == 2) {
+        
     }
     
 
