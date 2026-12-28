@@ -181,6 +181,10 @@ while (corect) {
             alert("Email or Password is not correct")
             }
         }
+        while (true) {
+            let chois1 = prompt("entre you chois \n 1- Withdraw Money: \n 2- Deposit Money: \n 3- Take a Loan: \n 4- Invest:");
+
+        }
     }
     
 
