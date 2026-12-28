@@ -132,8 +132,6 @@ while (corect) {
                 if (loan){
                    let lose = money * 0.1
                    money = money - lose
-                }else{
-                    alert("your have to antre over then 100dh ")
                 }
                 }
             }else if (chois1 == 4) {
@@ -142,8 +140,6 @@ while (corect) {
                     let receive = invest * 0.2
                 if (money <= invest*1.2){
                    money = invest + receive
-                }else{
-                    alert("your have to antre over then 100dh ")
                 }
                 }
             }
