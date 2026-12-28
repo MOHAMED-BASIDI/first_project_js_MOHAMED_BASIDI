@@ -104,7 +104,7 @@ function isValidPassword(password) {
     return noSpaces && hasSpecial && password.length >= 7;
 }
 while (corect) {
-    let chois = prompt("entre you chois \n 1- sign up \n 2- log in \n 2- change password");
+    let chois = prompt("entre you chois \n 1- sign up \n 2- log in \n 3- change password");
             
     if (chois == 1) {
         
@@ -182,8 +182,31 @@ while (corect) {
             }
         }
         while (true) {
+            let money = 5000
             let chois1 = prompt("entre you chois \n 1- Withdraw Money: \n 2- Deposit Money: \n 3- Take a Loan: \n 4- Invest:");
-
+            if (chois1 ==1) {
+                while (true) {
+                    let withdr = prompt("Enter the amount you wish to withdr ")
+                if ( withdr<= 5000 && withdr>= 100){
+                    money = money - withdr
+                    alert("your total money is " + money)
+                    break
+                }else{
+                    alert("the amount you can withdr is between 100dh to 5000dh")
+                }
+                }
+            }else if (chois1 ==2) {
+                while (true) {
+                    let deposit = prompt("Enter the amount you wish to Deposit: ")
+                if ( deposit>= 100){
+                    money = money + deposit
+                    alert("your total money is " + money)
+                    break
+                }else{
+                    alert("your have to antre over then 100dh ")
+                }
+                }
+            }
         }
     }
     
