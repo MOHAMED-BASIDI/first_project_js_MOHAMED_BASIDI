@@ -206,6 +206,16 @@ while (corect) {
                     alert("your have to antre over then 100dh ")
                 }
                 }
+            }else if (chois1 ==3) {
+                while (true) {
+                    let loan = money* 0.2
+                if (){
+                   let lose = money * 0.1
+                   money = money - lose
+                }else{
+                    alert("your have to antre over then 100dh ")
+                }
+                }
             }
         }
     }    
