@@ -126,7 +126,7 @@ while (corect) {
                     alert("your have to antre over then 100dh ")
                 }
                 }
-            }else if (chois1 == 3) {
+              }else if (chois1 == 3) {
                 while (true) {
                     let loan = money* 0.2
                 if (loan){
@@ -134,7 +134,7 @@ while (corect) {
                    money = money - lose
                 }
                 }
-            }else if (chois1 == 4) {
+              }else if (chois1 == 4) {
                 while (true) {
                     let invest = money
                     let receive = invest * 0.2
@@ -144,5 +144,17 @@ while (corect) {
                 }
             }
         }
-    }    
+    } else if (chois == 3){
+            let email = prompt("entre your Email: ")
+            let user = stock.find(u => u.email === email)
+            if (user) {
+            alert("Welcome " + user.fullname)
+            let password = prompt("entre your new password")
+            break
+            } else {
+            alert("Email or Password is not correct")
+            }
+            
+            
+    }   
 }
