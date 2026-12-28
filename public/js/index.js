@@ -170,7 +170,17 @@ while (corect) {
         } 
         
     } else if (chois == 2) {
-        
+        while (true) {
+            let email = prompt("entre your Email: ")
+            let password = prompt("entre your Password: ")
+            let user = stock.find(u => u.email === email && u.password === password)
+            if (user) {
+            alert("Welcome " + user.fullname)
+            break
+            } else {
+            alert("Email or Password is not correct")
+            }
+        }
     }
     
 
